@@ -1,6 +1,5 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=120&section=header"/>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jaownf&bg_color=000000&color=ffffff&line=ffffff&point=0a855c&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
  
 ### Main skills:
 ![Node.JS](https://img.shields.io/badge/-Node.JS-ffffff?style=for-the-badge&logo=node.js&labelColor=ffffff&textColor=0D1117)&nbsp;
